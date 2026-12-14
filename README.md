@@ -16,7 +16,7 @@ An AI project earns trust when the customer sees what works, what fails, and wha
 So I build that evidence myself. I define value with the customer first. I test model judgment against
 known answers. I keep deterministic checks in code, and I send exceptions to a person with the evidence attached.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/build-map.svg"/><img width="100%" src="assets/build-map-light.svg" alt="What I build, in four groups: Govern, Test, Serve, Decide. The links follow below."/></picture>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/build-map-narrow.svg"/><source media="(max-width: 640px)" srcset="assets/build-map-narrow-light.svg"/><source media="(prefers-color-scheme: dark)" srcset="assets/build-map.svg"/><img width="100%" src="assets/build-map-light.svg" alt="What I build, in four groups: Govern, Test, Serve, Decide. The links follow below."/></picture>
 
 | | Projects |
 | --- | --- |
@@ -32,4 +32,4 @@ Start with [A 99% Accurate Model Can Still Be a Bad Decision](https://frankbesch
 
 [LinkedIn](https://www.linkedin.com/in/frankbesch/) · [Substack](https://frankbesch.substack.com)
 
-<sub>Profile v2.2 · Quoin v3 · v2026.12.14-1511</sub>
+<sub>Profile v2.3 · Quoin v3 · v2026.12.14-1517</sub>
