@@ -32,4 +32,4 @@ Start with [A 99% Accurate Model Can Still Be a Bad Decision](https://frankbesch
 
 [LinkedIn](https://www.linkedin.com/in/frankbesch/) · [Substack](https://frankbesch.substack.com)
 
-<sub>Profile v2 · Quoin v3 · v2026.12.14-1445</sub>
+<sub>Profile v2.1 · Quoin v3 · v2026.12.14-1506</sub>
